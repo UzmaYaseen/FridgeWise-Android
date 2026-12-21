@@ -1,4 +1,4 @@
-# 🧊 FridgeWise — Smart Grocery & Expiry Tracker
+**`# 🧊 FridgeWise — Smart Grocery & Expiry Tracker`**
 
 **FridgeWise** is an Android mobile application built in **Java** that helps users manage their fridge inventory, track expiry dates, discover recipes from available ingredients, and reduce food waste.
 
@@ -38,3 +38,8 @@ com.example.fridgewise/
 ├── adapters/     # RecyclerView adapters for food items, recipes, and lists
 ├── models/       # POJO data models (FoodItem, Recipe, etc.)
 └── utils/        # DateUtils, ExpiryWorker, ExpiryAlarmReceiver, CookingTimerReceiver
+```
+## 👩‍💻 Contributors
+- **Uzma Yaseen** — [@UzmaYaseen](https://github.com/UzmaYaseen)
+- **Arisha Fatima** — [@ArishaFatima-official](https://github.com/ArishaFatima-official)
+- **Rimsha Shafqat** — [@rimsha7786](https://github.com/rimsha7786)
