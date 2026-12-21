@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "121940256281",
+    "project_id": "fridgewise-922c8",
+    "storage_bucket": "fridgewise-922c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:121940256281:android:9c7ba743227f9936872c88",
+        "android_client_info": {
+          "package_name": "com.example.fridgewise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPs3ESdXe050SphqVr3jT-KsOxVepXq3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.fridgewise">
+    <!-- permissoins-->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="FridgeWise"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FridgeWise">
+
+        <!-- App Yahan Se Start Hogi -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Internal Activities: exported="false" ensures these screens can only be opened inside FridgeWise (not by external apps) -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.RecipeDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.AddFoodActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.SettingsActivity"
+            android:exported="false" />
+
+        <!-- BroadcastReceiver: Triggers expiry alert notification when a food item is about to expire -->
+        <receiver
+            android:name=".utils.ExpiryAlarmReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- BroadcastReceiver: Triggers notification when the recipe cooking timer finishes -->
+        <receiver
+            android:name=".utils.CookingTimerReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+    </application>
+</manifest>

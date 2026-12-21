@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Toggle Buttons: Shopping List vs Waste History -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <Button
+            android:id="@+id/btnTabShopping"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/navy_primary"
+            android:text="Shopping List"
+            android:textColor="@color/lemon_accent"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnTabWaste"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/glacier_blue"
+            android:text="Waste History"
+            android:textColor="@color/navy_primary"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Shopping Input Bar (Hidden when Waste History is active) -->
+    <LinearLayout
+        android:id="@+id/layoutAddShopping"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etShoppingItem"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@color/white"
+            android:hint="Add item to buy..."
+            android:paddingHorizontal="12dp" />
+
+        <Button
+            android:id="@+id/btnAddShopping"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="@color/lemon_accent"
+            android:text="ADD"
+            android:textColor="@color/navy_primary"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- RecyclerView for Shopping List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvShoppingList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- ListView for Simple Waste History -->
+    <ListView
+        android:id="@+id/lvWasteHistory"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@color/glacier_light"
+        android:dividerHeight="8dp"
+        android:visibility="gone" />
+
+</LinearLayout>

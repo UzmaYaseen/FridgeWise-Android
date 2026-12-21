@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Image Color Palette -->
+    <color name="navy_primary">#0C1E48</color>       <!-- Deep Navy (Headers, Primary Text, Status Bar) -->
+    <color name="glacier_blue">#61A7EA</color>       <!-- Glacier Blue (Cards, Accents, Icons) -->
+    <color name="glacier_light">#EBF4FD</color>      <!-- Soft Ice Tint (Screen Background) -->
+    <color name="lemon_accent">#F3EA1E</color>       <!-- Electric Lemon (Buttons, Expiring Soon Highlight) -->
+
+    <!-- Supporting & Status Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#5A6B8C</color>
+    <color name="status_fresh">#2E7D32</color>       <!-- Fresh Green -->
+    <color name="status_fresh_bg">#E8F5E9</color>
+    <color name="status_warning">#B28900</color>     <!-- Dark Lemon/Amber Text -->
+    <color name="status_expired">#D32F2F</color>     <!-- Expired Red -->
+    <color name="status_expired_bg">#FFEBEE</color>
+</resources>

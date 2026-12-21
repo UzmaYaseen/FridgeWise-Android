@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.FridgeWise" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/navy_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/glacier_blue</item>
+        <item name="colorOnSecondary">@color/navy_primary</item>
+
+        <!-- Default Status Bar Setup (No Overlap) -->
+        <item name="android:statusBarColor">@color/navy_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="android:windowBackground">@color/glacier_light</item>
+    </style>
+</resources>
